@@ -1,0 +1,35 @@
+body{
+    text-align: center;
+    font-family: Arial;
+    background-color: #eef;
+}
+
+
+#gameArea{
+    width: 300px;
+    height: 300px;
+    border: 2px solid grey;
+    margin: 30px auto;
+    position: relative;
+    background-color: white;
+}
+
+
+#box{
+    width: 60px;
+    height: 60px;
+    background-color: red;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+
+button{
+padding: 10px 20px;
+font-size: 16px;
+cursor: pointer;
+
+}
